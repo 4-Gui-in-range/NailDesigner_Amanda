@@ -1,10 +1,12 @@
+const base = import.meta.env.BASE_URL;
+
 export const MODEL_HERO_IMAGES = [
-	'/public/WhatsApp Image 2026-05-02 at 21.41.29.jpeg',
-	'/public/WhatsApp Image 2026-05-02 at 18.16.34.jpeg',
-	'/public/WhatsApp Image 2026-05-02 at 18.16.33 (4).jpeg',
-	'/public/WhatsApp Image 2026-05-02 at 18.16.33 (3).jpeg',
-	'/public/WhatsApp Image 2026-05-02 at 18.16.33 (2).jpeg',
-	'/public/WhatsApp Image 2026-05-02 at 18.16.33 (1).jpeg'
+	`${base}WhatsApp Image 2026-05-02 at 21.41.29.jpeg`,
+	`${base}WhatsApp Image 2026-05-02 at 18.16.34.jpeg`,
+	`${base}WhatsApp Image 2026-05-02 at 18.16.33 (4).jpeg`,
+	`${base}WhatsApp Image 2026-05-02 at 18.16.33 (3).jpeg`,
+	`${base}WhatsApp Image 2026-05-02 at 18.16.33 (2).jpeg`,
+	`${base}WhatsApp Image 2026-05-02 at 18.16.33 (1).jpeg`
 ];
 
 export const MODEL_HERO_IMAGE = MODEL_HERO_IMAGES[0];
